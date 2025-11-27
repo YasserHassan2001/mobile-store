@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن - موبايل زون</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/ar-style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"><h1>موبايل زون</h1></div>
+            <nav>
+                    <ul>
+                        <!-- لاحظ شلنا النقطتين والسلاش عشان يفضل جوه فولدر العربي -->
+                        <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                        <li><a href="phones.html#products" class="nav-link">موبايلات</a></li>
+                        <li><a href="appliances.html#products" class="nav-link">أجهزة منزلية</a></li>
+                        <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    </ul>
+            </nav>
+            <div class="lang-switch"><button id="langBtn">English</button></div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </header>
+
+    <section class="about-page" style="padding:100px 0;text-align:center;background:#f8f9fa;">
+        <div class="container">
+            <h1 style="font-size:48px;color:#222;margin-bottom:30px;">من نحن</h1>
+            <p style="font-size:20px;line-height:2;max-width:800px;margin:0 auto 40px;">
+                مرحبًا بكم في <strong>موبايل زون</strong>، المتجر الإلكتروني الأول في مصر للموبايلات والأجهزة المنزلية بأفضل الأسعار!
+            </p>
+            <p style="font-size:18px;line-height:2;max-width:800px;margin:0 auto;">
+                نحن فريق شغوف بالتكنولوجيا، نسعى لتقديم أحدث الأجهزة بأسعار تنافسية، ضمان أصلي، شحن مجاني، وخدمة عملاء على مدار الساعة.
+            </p>
+            <div style="margin-top:60px;">
+                <h2 style="color:#00bcd4;">رؤيتنا</h2>
+                <p>أن نكون الوجهة الأولى لكل مصري يبحث عن جودة عالية وسعر مناسب</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>موبايل زون</h3>
+                    <p>أفضل عروض الموبايلات والأجهزة المنزلية في مصر بأسعار تنافسية وشحن مجاني!</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="#">موبايلات</a></li>
+                        <li><a href="#">أجهزة منزلية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>طرق الدفع</h4>
+                    <p>فودافون كاش • بطاقات بنكية • الدفع عند الاستلام</p>
+                </div>
+                <div class="footer-col">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fas fa-phone"></i> 010xxx xxx xx</p>
+                    <p><i class="fas fa-envelope"></i> info@mobilezone.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> القاهرة - مدينة نصر</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 موبايل زون - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- مودال السلة -->
+    <div class="cart-modal" id="cartModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <strong>الإجمالي: <span id="totalPrice">0</span> ج.م</strong>
+            </div>
+            <button class="checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <script src="../js/language.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

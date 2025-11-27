@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موبايل زون - أفضل العروض على الموبايلات والأجهزة المنزلية</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/ar-style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"><h1>موبايل زون</h1></div>
+            <nav>
+                    <ul>
+                        <!-- لاحظ شلنا النقطتين والسلاش عشان يفضل جوه فولدر العربي -->
+                        <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                        <li><a href="phones.html#products" class="nav-link">موبايلات</a></li>
+                        <li><a href="appliances.html#products" class="nav-link">أجهزة منزلية</a></li>
+                        <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    </ul>
+            </nav>
+            <div class="lang-switch"><button id="langBtn">English</button></div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-slider">
+        <div class="slides-container">
+            <div class="slide active">
+                <img src="../images/slider1.jpg" alt="عرض 1">
+                <div class="slide-content">
+                    <h2>خصم 50% على جميع الموبايلات</h2>
+                    <p>عروض لفترة محدودة!</p>
+                    <a href="#" class="btn">تسوق الآن</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="../images/slider2.jpg" alt="عرض 2">
+                <div class="slide-content">
+                    <h2>أجهزة منزلية بأسعار خيالية</h2>
+                    <p>شحن مجاني لكل الطلبات</p>
+                    <a href="#" class="btn">اكتشف العروض</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="../images/slider3.jpg" alt="عرض 3">
+                <div class="slide-content">
+                    <h2>iPhone 15 Pro بـ 39,999 فقط!</h2>
+                    <p>آخر 10 قطع</p>
+                    <a href="#" class="btn">اشتري دلوقتي</a>
+                </div>
+            </div>
+        </div>
+        <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+        <div class="dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="container">
+            <div class="filters">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="ابحث عن منتج...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="category-buttons">
+                    <button class="filter-btn active" data-category="all">الكل</button>
+                    <button class="filter-btn" data-category="phones">موبايلات</button>
+                    <button class="filter-btn" data-category="appliances">أجهزة منزلية</button>
+                    <button class="filter-btn" data-category="accessories">إكسسوارات</button>
+                </div>
+            </div>
+            <h2 class="section-title">أحدث العروض</h2>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>موبايل زون</h3>
+                    <p>أفضل عروض الموبايلات والأجهزة المنزلية في مصر بأسعار تنافسية وشحن مجاني!</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="#">موبايلات</a></li>
+                        <li><a href="#">أجهزة منزلية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>طرق الدفع</h4>
+                    <p>فودافون كاش • بطاقات بنكية • الدفع عند الاستلام</p>
+                </div>
+                <div class="footer-col">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fas fa-phone"></i> 010xxx xxx xx</p>
+                    <p><i class="fas fa-envelope"></i> info@mobilezone.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> القاهرة - مدينة نصر</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 موبايل زون - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <strong>الإجمالي: <span id="totalPrice">0</span> ج.م</strong>
+            </div>
+            <button class="checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <script src="../js/products.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

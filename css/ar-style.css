@@ -1,0 +1,105 @@
+@import url('style.css');
+
+
+body { 
+    direction: rtl;
+    text-align: right;
+    font-family: 'Cairo', sans-serif;
+}
+
+
+header .container { 
+    flex-direction: row-reverse; 
+}
+
+
+nav ul {
+    padding-right: 0;
+    flex-direction: row-reverse;
+}
+nav ul li {
+    margin-left: 20px;
+    margin-right: 0;
+}
+
+
+.product-card {
+    direction: rtl;
+    text-align: right;
+    
+    transform: translateZ(0); 
+    backface-visibility: hidden;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* تثبيت حاوية الصورة */
+.image-container {
+    height: 250px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    overflow: hidden;
+}
+
+.product-card img {
+    max-height: 100%;
+    max-width: 100%;
+    width: auto; 
+    margin: 0 auto;
+    display: block;
+}
+
+
+.cart-icon {
+    margin-right: 20px; 
+}
+.cart-count {
+    right: auto;
+    left: -10px; 
+}
+
+
+.search-box input {
+    padding: 12px 15px 12px 45px; 
+}
+.search-box i {
+    right: auto;
+    left: 15px; 
+}
+
+
+.new-price {
+    margin-left: 0;
+    margin-right: 10px;
+}
+
+
+
+
+.cart-icon {
+    position: relative !important;
+    display: inline-block;
+    width: fit-content;
+}
+
+
+.cart-count {
+    position: absolute !important;
+    top: -8px !important;
+    left: -10px !important; 
+    right: auto !important;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #e74c3c;
+    color: white;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+    z-index: 10;
+}

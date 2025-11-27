@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Zone - Best Deals on Phones & Home Appliances</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+
+
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo"><h1>Mobile Zone</h1></div>
+            <nav>
+                    <ul>
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="phones.html#products" class="nav-link">phones</a></li>
+                        <li><a href="appliances.html#products" class="nav-link">Home Appliances</a></li>
+                        <li><a href="about.html" class="nav-link">About Us</a></li>
+                    </ul>
+            </nav>
+            <div class="lang-switch">
+                <button id="langBtn">العربية</button>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Side Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="close-menu" onclick="toggleMobileMenu()">&times;</div>
+        <ul>
+            <li><a href="index.html" onclick="toggleMobileMenu()">Home</a></li>
+            <li><a href="#" onclick="toggleMobileMenu()">Phones</a></li>
+            <li><a href="#" onclick="toggleMobileMenu()">Home Appliances</a></li>
+            <li><a href="#" onclick="toggleMobileMenu()">Accessories</a></li>
+            <li><a href="about.html" onclick="toggleMobileMenu()">About Us</a></li>
+            <li><a href="#" onclick="toggleMobileMenu()">Contact Us</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slides-container">
+            <div class="slide active">
+                <img src="images/slider1.jpg" alt="Offer 1">
+                <div class="slide-content">
+                    <h2>50% OFF on All Phones</h2>
+                    <p>Limited time offer!</p>
+                    <a href="#" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/slider2.jpg" alt="Offer 2">
+                <div class="slide-content">
+                    <h2>Home Appliances at Crazy Prices</h2>
+                    <p>Free Shipping on All Orders</p>
+                    <a href="#" class="btn">Discover Offers</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/slider3.jpg" alt="Offer 3">
+                <div class="slide-content">
+                    <h2>iPhone 15 Pro Only 39,999 EGP!</h2>
+                    <p>Last 10 pieces</p>
+                    <a href="#" class="btn">Buy Now</a>
+                </div>
+            </div>
+        </div>
+        <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+        <div class="dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Filters & Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="filters">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search for a product...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="category-buttons">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="phones">Phones</button>
+                    <button class="filter-btn" data-category="appliances">Home Appliances</button>
+                    <button class="filter-btn" data-category="accessories">Accessories</button>
+                </div>
+            </div>
+            <h2 class="section-title">Latest Offers</h2>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Mobile Zone</h3>
+                    <p>Best deals on mobiles & home appliances in Egypt with free shipping!</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Phones</a></li>
+                        <li><a href="#">Appliances</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Payment Methods</h4>
+                    <p>Vodafone Cash • Credit Cards • Cash on Delivery</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> 010xxx xxx xx</p>
+                    <p><i class="fas fa-envelope"></i> info@mobilezone.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Cairo - Nasr City</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Mobile Zone - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <strong>Total: <span id="totalPrice">0</span> EGP</strong>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+
+
+
+<script src="js/products.js"></script>
+<script src="js/language.js"></script>   
+<script src="js/main.js"></script>
+</body>
+</html>
